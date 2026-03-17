@@ -1,0 +1,1 @@
+Step 1: GET CLEAN DATAAAAAAAAAAAA! (been 4 hours and I still dont have the data)
